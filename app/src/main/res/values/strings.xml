@@ -1,0 +1,177 @@
+<resources>
+    <string name="app_name">calculator</string>
+    <string name="_7">7</string>
+    <string name="_8">8</string>
+    <string name="_9">9</string>
+    <string name="division">/</string>
+    <string name="_4">4</string>
+    <string name="_5">5</string>
+    <string name="_6">6</string>
+    <string name="multiply">*</string>
+    <string name="_1">1</string>
+    <string name="_2">2</string>
+    <string name="_3">3</string>
+    <string name="substruction">-</string>
+    <string name="_0">0</string>
+    <string name="decimal">.</string>
+    <string name="equal">=</string>
+    <string name="addition">+</string>
+    <string name="pi">π</string>
+    <string name="root">√</string>
+    <string name="end_braket">)</string>
+    <string name="start_braket">(</string>
+    <string name="power">^</string>
+    <string name="tan">tan</string>
+    <string name="cos">cos</string>
+    <string name="sin">sin</string>
+    <string name="log">log</string>
+    <string name="percentage">%</string>
+    <string name="del">DEL</string>
+    <string name="ac">AC</string>
+    <string name="error">Error</string>
+    <string name="theme_control">Theme Control</string>
+    <string name="light">Light</string>
+    <string name="dark">Dark</string>
+    <string name="binary_calculator">Binary Calculator</string>
+    <string name="math_formulas">Math Formulas</string>
+    <string name="age_calculator">Age Calculator</string>
+    <string name="about_us">About Us</string>
+    <string name="todo">TODO</string>
+    <string name="select_date_of_birth">Select Date of Birth</string>
+    <string name="pick_date_of_birth">Pick Date of Birth</string>
+    <string name="your_age">Your Age:</string>
+    <string name="select_second_date_of_birth_for_age_difference">Select Second Date of Birth (For Age Difference)</string>
+    <string name="pick_second_date_of_birth">Pick Second Date of Birth</string>
+    <string name="age_difference">Age Difference:</string>
+    <string name="enter_a_number">Enter a number</string>
+    <string name="convert">Convert</string>
+    <string name="decimal_number">Decimal:</string>
+    <string name="binary">Binary:</string>
+    <string name="octal">Octal:</string>
+    <string name="hexadecimal">Hexadecimal:</string>
+    <string name="organization">AB Stdio</string>
+
+
+    <string-array name="formats">
+        <item>Binary</item>
+        <item>Octal</item>
+        <item>Decimal</item>
+        <item>Hexadecimal</item>
+    </string-array>
+
+
+        <!-- Titles -->
+        <string name="math_formulas_title">Math Formulas</string>
+        <string name="basic_algebra_title">Basic Algebra Formulas</string>
+        <string name="cube_formulas_title">Cube Formulas</string>
+        <string name="special_case_formulas_title">Special Case Formulas</string>
+        <string name="trigonometric_formulas_title">Trigonometric Formulas</string>
+        <string name="differentiation_formulas_title">Differentiation Formulas</string>
+        <string name="integration_formulas_title">Integration Formulas</string>
+        <string name="geometric_formulas_title">Geometric Formulas</string>
+        <string name="others_formulas_title">Other Formulas</string>
+
+        <!-- Basic Algebra Formulas -->
+        <string name="basic_algebra_formulas">
+        • Square Formulas\n
+        • (a + b)² = a² + b² + 2ab\n
+        • (a − b)² = a² + b² − 2ab\n
+        • a² − b² = (a − b) (a + b)\n
+        • (x + a) (x + b) = x² + (a + b) x + ab\n
+        • (a + b + c)² = a² + b² + c² + 2ab + 2bc + 2ca\n
+        • (a + (−b) + (−c))² = a² + (−b)² + (−c)² + 2a (−b) + 2 (−b) (−c) + 2a (−c)\n
+        • (a − b − c)² = a² + b² + c² − 2ab + 2bc − 2ca
+    </string>
+
+        <!-- Cube Formulas -->
+        <string name="cube_formulas">
+        • (a + b)³ = a³ + b³ + 3ab(a + b)\n
+        • (a − b)³ = a³ − b³ − 3ab(a − b)\n
+        • a³ − b³ = (a − b) (a² + b² + ab)\n
+        • a³ + b³ = (a + b) (a² + b² − ab)\n
+        • (a + b + c)³ = a³ + b³ + c³ + 3(a + b)(b + c)(c + a)\n
+        • a³ + b³ + c³ − 3abc = (a + b + c) (a² + b² + c² − ab − bc − ac)\n
+        • If (a + b + c) = 0, a³ + b³ + c³ = 3abc
+    </string>
+
+        <!-- Special Case Formulas -->
+        <string name="special_case_formulas">
+        • aⁿ − bⁿ = (a − b) (aⁿ−¹ + aⁿ−²b¹ + aⁿ−³b² + …. + a¹bⁿ−² + bⁿ−¹)\n
+        • √a = a¹/₂\n
+        • ∛a = a¹/₃\n
+        • n√a = a¹/n\n
+        • aᵖ · aᵎ = aᵖ + q\n
+        • aᵖ / aᵎ = aᵖ − q\n
+        • aᵖ · bᵖ = (ab)ᵖ\n
+        • (aᵖ)ᵎ = aᵖq\n
+        • a⁰ = 1\n
+        • a⁻ⁿ = 1/aⁿ
+    </string>
+
+        <!-- Trigonometric Formulas -->
+        <string name="trigonometric_formulas">
+        • sin²θ + cos²θ = 1\n
+        • 1 + tan²θ = sec²θ\n
+        • 1 + cot²θ = csc²θ\n
+        • sin(2θ) = 2 sin(θ) cos(θ)\n
+        • cos(2θ) = cos²(θ) − sin²(θ)\n
+        • tan(2θ) = 2 tan(θ) / (1 − tan²(θ))\n
+        • sin(θ ± φ) = sin(θ) cos(φ) ± cos(θ) sin(φ)\n
+        • cos(θ ± φ) = cos(θ) cos(φ) ∓ sin(θ) sin(φ)
+    </string>
+
+        <!-- Differentiation Formulas -->
+        <string name="differentiation_formulas">
+        • d/dx [c] = 0\n
+        • d/dx [x^n] = n x^(n−1)\n
+        • d/dx [sin(x)] = cos(x)\n
+        • d/dx [cos(x)] = −sin(x)\n
+        • d/dx [e^x] = e^x\n
+        • d/dx [ln(x)] = 1/x\n
+        • d/dx [u ± v] = du/dx ± dv/dx\n
+        • d/dx [u · v] = u (dv/dx) + v (du/dx)\n
+        • d/dx [u / v] = (v (du/dx) − u (dv/dx)) / v²
+    </string>
+
+        <!-- Integration Formulas -->
+        <string name="integration_formulas">
+        • ∫ c dx = c x + C\n
+        • ∫ x^n dx = (x^(n+1)) / (n+1) + C\n
+        • ∫ sin(x) dx = -cos(x) + C\n
+        • ∫ cos(x) dx = sin(x) + C\n
+        • ∫ e^x dx = e^x + C\n
+        • ∫ 1/x dx = ln|x| + C\n
+        • ∫ u ± v dx = ∫ u dx ± ∫ v dx\n
+        • ∫ u · v dx = ∫ u dx · v − ∫ (du/dx · v) dx\n
+        • ∫ u / v dx = ∫ (u / v) dx
+    </string>
+
+    <!-- Geometric Formulas -->
+    <string name="geometric_formulas">
+    • Area of a Circle = π r² (where r is the radius)\n
+    • Circumference of a Circle = 2 π r (where r is the radius)\n
+    • Area of a Triangle = 1/2 b h (where b is the base, h is the height)\n
+    • Area of a Rectangle = l w (where l is the length, w is the width)\n
+    • Volume of a Sphere = 4/3 π r³ (where r is the radius)\n
+    • Volume of a Cylinder = π r² h (where r is the radius, h is the height)\n
+    • Volume of a Cone = 1/3 π r² h (where r is the radius, h is the height)\n
+    • Volume of a Rectangular Prism = l w h (where l is the length, w is the width, h is the height)
+</string>
+
+    <!-- Other Formulas -->
+    <string name="others_formulas">
+    • Pythagorean Theorem: a² + b² = c² (where a and b are the legs, c is the hypotenuse)\n
+    • Quadratic Formula: x = [−b ± √(b² − 4ac)] / 2a (where a, b, and c are coefficients)\n
+    • Euler\'s Formula: e^(iθ) = cos(θ) + i sin(θ) (where θ is the angle, e is the base of natural logarithms)\n
+    • Binomial Theorem: (a + b)ⁿ = Σ [C(n, k) a^(n−k) b^k] (where a and b are terms, n is the exponent, C(n, k) is a binomial coefficient)\n
+    • Law of Cosines: c² = a² + b² − 2ab cos(γ) (where a, b, and c are the sides of the triangle, γ is the angle opposite side c)
+</string>
+
+
+    <string name="about_me_description">Welcome to AB Stdio! We are dedicated to creating innovative solutions and high-quality applications to meet the needs of our clients.</string>
+    <string name="contact_us">Contact Us:</string>
+    <string name="email">Email:</string>
+    <string name="shairfinalamintusher_gmail_com">shairfinalamintusher@gmail.com</string>
+
+
+</resources>

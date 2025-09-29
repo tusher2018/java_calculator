@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+
+        android:id="@+id/theme_control"
+        android:title="@string/theme_control">
+    </item>
+
+    <item
+        android:id="@+id/menu_binary_calculator"
+        android:title="@string/binary_calculator" />
+
+    <item
+        android:id="@+id/menu_math_formulas"
+        android:title="@string/math_formulas" />
+
+    <item
+        android:id="@+id/menu_age_calculator"
+        android:title="@string/age_calculator" />
+
+    <item
+        android:id="@+id/menu_about_us"
+        android:title="@string/about_us" />
+</menu>

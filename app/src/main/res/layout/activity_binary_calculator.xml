@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:padding="16dp">
+
+    <!-- Input Field -->
+    <EditText
+        android:id="@+id/inputId"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:hint="@string/enter_a_number"
+        android:inputType="text"
+        android:layout_marginBottom="16dp"
+        android:autofillHints="" />
+
+    <!-- Spinner for selecting input format -->
+    <Spinner
+        android:minHeight="50dp"
+        android:id="@+id/inputFormatSpinner"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/inputId"
+        android:layout_marginBottom="16dp"
+        android:entries="@array/formats" />
+
+    <!-- Button to Convert -->
+    <Button
+        android:id="@+id/convertButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/inputFormatSpinner"
+        android:layout_centerHorizontal="true"
+
+        android:layout_marginStart="4dp"
+        android:layout_marginTop="4dp"
+        android:layout_marginEnd="4dp"
+        android:layout_marginBottom="4dp"
+        android:text="@string/convert" />
+
+    <!-- Output Fields -->
+    <TextView
+        android:id="@+id/decimalOutput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/decimal_number"
+        android:textSize="18sp"
+        android:layout_below="@id/convertButton"
+        android:layout_marginBottom="8dp" />
+
+    <TextView
+        android:id="@+id/binaryOutput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/binary"
+        android:textSize="18sp"
+        android:layout_below="@id/decimalOutput"
+        android:layout_marginBottom="8dp" />
+
+    <TextView
+        android:id="@+id/octalOutput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/octal"
+        android:textSize="18sp"
+        android:layout_below="@id/binaryOutput"
+        android:layout_marginBottom="8dp" />
+
+    <TextView
+        android:id="@+id/hexOutput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/hexadecimal"
+        android:textSize="18sp"
+        android:layout_below="@id/octalOutput" />
+
+</RelativeLayout>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Variants of black -->
+<!--    <color name="black_90">#E6000000</color> &lt;!&ndash; 90% opacity &ndash;&gt;-->
+    <color name="black_80">#CC000000</color> <!-- 80% opacity -->
+<!--    <color name="black_70">#B3000000</color> &lt;!&ndash; 70% opacity &ndash;&gt;-->
+<!--    <color name="black_60">#99000000</color> &lt;!&ndash; 60% opacity &ndash;&gt;-->
+<!--    <color name="black_50">#80000000</color> &lt;!&ndash; 50% opacity &ndash;&gt;-->
+<!--    <color name="black_10">#1A000000</color> &lt;!&ndash; 50% opacity &ndash;&gt;-->
+
+    <!-- Variants of white -->
+<!--    <color name="white_90">#E6FFFFFF</color> &lt;!&ndash; 90% opacity &ndash;&gt;-->
+<!--    <color name="white_80">#CCFFFFFF</color> &lt;!&ndash; 80% opacity &ndash;&gt;-->
+<!--    <color name="white_70">#B3FFFFFF</color> &lt;!&ndash; 70% opacity &ndash;&gt;-->
+<!--    <color name="white_60">#99FFFFFF</color> &lt;!&ndash; 60% opacity &ndash;&gt;-->
+<!--    <color name="white_50">#80FFFFFF</color> &lt;!&ndash; 50% opacity &ndash;&gt;-->
+<!--    <color name="white_10">#1AFFFFFF</color> &lt;!&ndash; 50% opacity &ndash;&gt;-->
+</resources>

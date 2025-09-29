@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_margin="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Title -->
+        <TextView
+            android:id="@+id/title_math_formulas"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/math_formulas_title"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Basic Algebra Formulas -->
+        <TextView
+            android:id="@+id/text_basic_algebra"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/basic_algebra_title"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:id="@+id/formulas_basic_algebra"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/basic_algebra_formulas"
+            android:textSize="16sp"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Cube Formulas -->
+        <TextView
+            android:id="@+id/text_cube_formulas"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/cube_formulas_title"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:id="@+id/formulas_cube_formulas"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/cube_formulas"
+            android:textSize="16sp"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Special Case Formulas -->
+        <TextView
+            android:id="@+id/text_special_case_formulas"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/special_case_formulas_title"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:id="@+id/formulas_special_case_formulas"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/special_case_formulas"
+            android:textSize="16sp"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Trigonometric Formulas -->
+        <TextView
+            android:id="@+id/text_trigonometric_formulas"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/trigonometric_formulas_title"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:id="@+id/formulas_trigonometric_formulas"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/trigonometric_formulas"
+            android:textSize="16sp"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Differentiation Formulas -->
+        <TextView
+            android:id="@+id/text_differentiation_formulas"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/differentiation_formulas_title"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:id="@+id/formulas_differentiation_formulas"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/differentiation_formulas"
+            android:textSize="16sp"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Integration Formulas -->
+        <TextView
+            android:id="@+id/text_integration_formulas"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/integration_formulas_title"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:id="@+id/formulas_integration_formulas"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/integration_formulas"
+            android:textSize="16sp"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Geometric Formulas -->
+        <TextView
+            android:id="@+id/text_geometric_formulas"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/geometric_formulas_title"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:id="@+id/formulas_geometric_formulas"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/geometric_formulas"
+            android:textSize="16sp"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Other Formulas -->
+        <TextView
+            android:id="@+id/text_others_formulas"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/others_formulas_title"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:id="@+id/formulas_others_formulas"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/others_formulas"
+            android:textSize="16sp"/>
+    </LinearLayout>
+</ScrollView>
